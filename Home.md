@@ -1,4 +1,4 @@
-# Platform examples
+## Platform examples
 
 | Atari | Type | Thumbs |
 | -------- | ---- | ------ |
