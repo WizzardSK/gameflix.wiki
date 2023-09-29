@@ -16,10 +16,6 @@
 | Amiga  | [No-Intro](https://myrient.erista.me/files/No-Intro/Commodore%20-%20Amiga) | [libretro](http://thumbnails.libretro.com/Commodore%20-%20Amiga) 
 | Amiga CD32 | [Redump](https://myrient.erista.me/files/Redump/Commodore%20-%20Amiga%20CD32) | [libretro](https://thumbnails.libretro.com/Commodore%20-%20CD32) 
 
-
-| Intellivision  | [No-Intro](https://myrient.erista.me/files/No-Intro/Mattel%20-%20Intellivision) | [libretro](http://thumbnails.libretro.com/Mattel%20-%20Intellivision) 
-| Colecovision | [No-Intro](https://myrient.erista.me/files/No-Intro/Coleco%20-%20ColecoVision) | [libretro](http://thumbnails.libretro.com/Coleco%20-%20ColecoVision) 
-
 | Sony | Type | Thumbs |
 | -------- | ---- | ------ |
 | PlayStation  | [Redump](https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation) | [libretro](http://thumbnails.libretro.com/Sony%20-%20PlayStation)
@@ -43,6 +39,7 @@
 | PC Engine | [No-Intro](https://myrient.erista.me/files/No-Intro/NEC%20-%20PC%20Engine%20-%20TurboGrafx-16) | [libretro](http://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016)
 | PC Engine CD | [Redump](https://myrient.erista.me/files/Redump/NEC%20-%20PC%20Engine%20CD%20&%20TurboGrafx%20CD) | [libretro](http://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD)
 | PC Engine 2 | [No-Intro](https://myrient.erista.me/files/No-Intro/NEC%20-%20PC%20Engine%20SuperGrafx) | [libretro](https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20SuperGrafx)
+| PC-FX | [Redump](https://myrient.erista.me/files/Redump/NEC%20-%20PC-FX%20&%20PC-FXGA) | [libretro](https://thumbnails.libretro.com/NEC%20-%20PC-FX)
 
 | Sega | Type | Thumbs |
 | -------- | ---- | ------ |
@@ -62,3 +59,5 @@
 | Neo Geo Pocket | [No-Intro](https://myrient.erista.me/files/No-Intro/SNK%20-%20NeoGeo%20Pocket) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20Pocket)
 | Neo Geo Pocket Color | [No-Intro](https://myrient.erista.me/files/No-Intro/SNK%20-%20NeoGeo%20Pocket%20Color) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20Pocket%20Color)
 | Neo Geo CD | [Redump](https://myrient.erista.me/files/Redump/SNK%20-%20Neo%20Geo%20CD) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20CD)
+| Intellivision  | [No-Intro](https://myrient.erista.me/files/No-Intro/Mattel%20-%20Intellivision) | [libretro](http://thumbnails.libretro.com/Mattel%20-%20Intellivision) 
+| Colecovision | [No-Intro](https://myrient.erista.me/files/No-Intro/Coleco%20-%20ColecoVision) | [libretro](http://thumbnails.libretro.com/Coleco%20-%20ColecoVision) 
