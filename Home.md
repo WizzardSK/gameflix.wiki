@@ -52,12 +52,20 @@
 | Saturn | [Redump](https://myrient.erista.me/files/Redump/Sega%20-%20Saturn) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Saturn)
 | Dreamcast |  [Redump](https://myrient.erista.me/files/Redump/Sega%20-%20Dreamcast) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Dreamcast)
 
-| Other | Type | Thumbs |
+| Microsoft| Type | Thumbs |
 | -------- | ---- | ------ |
-| 3DO | [Redump](https://myrient.erista.me/files/Redump/Panasonic%20-%203DO%20Interactive%20Multiplayer) | [libretro](http://thumbnails.libretro.com/The%203DO%20Company%20-%203D)
-| DOS | [eXoDOS](https://the-eye.eu/public/Games/eXo/eXoDOS_v5/eXo/eXoDOS) | [libretro](http://thumbnails.libretro.com/DOS)
+| MS-DOS | [eXoDOS](https://the-eye.eu/public/Games/eXo/eXoDOS_v5/eXo/eXoDOS) | [libretro](http://thumbnails.libretro.com/DOS)
+| MSX 1 | [No-Intro](https://myrient.erista.me/files/No-Intro/Microsoft%20-%20MSX) | [libretro](https://thumbnails.libretro.com/Microsoft%20-%20MSX)
+| MSX 2 | [No-Intro](https://myrient.erista.me/files/No-Intro/Microsoft%20-%20MSX2) | [libretro](https://thumbnails.libretro.com/Microsoft%20-%20MSX2)
+
+| SNK | Type | Thumbs |
+| -------- | ---- | ------ |
 | Neo Geo Pocket | [No-Intro](https://myrient.erista.me/files/No-Intro/SNK%20-%20NeoGeo%20Pocket) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20Pocket)
 | Neo Geo Pocket Color | [No-Intro](https://myrient.erista.me/files/No-Intro/SNK%20-%20NeoGeo%20Pocket%20Color) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20Pocket%20Color)
 | Neo Geo CD | [Redump](https://myrient.erista.me/files/Redump/SNK%20-%20Neo%20Geo%20CD) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20CD)
+
+| Other | Type | Thumbs |
+| -------- | ---- | ------ |
 | Intellivision  | [No-Intro](https://myrient.erista.me/files/No-Intro/Mattel%20-%20Intellivision) | [libretro](http://thumbnails.libretro.com/Mattel%20-%20Intellivision) 
 | Colecovision | [No-Intro](https://myrient.erista.me/files/No-Intro/Coleco%20-%20ColecoVision) | [libretro](http://thumbnails.libretro.com/Coleco%20-%20ColecoVision) 
+| 3DO | [Redump](https://myrient.erista.me/files/Redump/Panasonic%20-%203DO%20Interactive%20Multiplayer) | [libretro](http://thumbnails.libretro.com/The%203DO%20Company%20-%203D)
