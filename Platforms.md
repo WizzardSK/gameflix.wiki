@@ -1,4 +1,3 @@
-
 | Platform | Type | Thumbs |
 | -------- | ---- | ------ |
 | Atari 2600 | [No-Intro](https://myrient.erista.me/files/No-Intro/Atari%20-%202600) | [libretro](http://thumbnails.libretro.com/Atari%20-%202600) 
@@ -26,6 +25,7 @@
 | Nintendo 64 | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Nintendo%2064%20(ByteSwapped)) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064)
 | GameCube | [Redump](https://myrient.erista.me/files/Redump/Nintendo%20-%20GameCube%20-%20NKit%20RVZ%20[zstd-19-128k]) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20GameCube)
 | Wii | [Redump](https://myrient.erista.me/files/Redump/Nintendo%20-%20Wii%20-%20NKit%20RVZ%20[zstd-19-128k]) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Wii)
+| Nintendo DS | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Nintendo%20DS%20(Decrypted)) | [libretro](https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS)
 | PC Engine CD | [Redump](https://myrient.erista.me/files/Redump/NEC%20-%20PC%20Engine%20CD%20&%20TurboGrafx%20CD) | [libretro](http://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD)
 | SG-1000 | [No-Intro](https://myrient.erista.me/files/No-Intro/Sega%20-%20SG-1000) | [libretro](http://thumbnails.libretro.com/Sega%20-%20SG-1000)
 | Master System | [No-Intro](https://myrient.erista.me/files/No-Intro/Sega%20-%20Master%20System%20-%20Mark%20III) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III)
