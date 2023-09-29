@@ -1,3 +1,5 @@
+# Platform examples
+
 | Atari | Type | Thumbs |
 | -------- | ---- | ------ |
 | Atari 2600 | [No-Intro](https://myrient.erista.me/files/No-Intro/Atari%20-%202600) | [libretro](http://thumbnails.libretro.com/Atari%20-%202600) 
