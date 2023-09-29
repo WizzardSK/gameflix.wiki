@@ -19,9 +19,15 @@
 
 | Intellivision  | [No-Intro](https://myrient.erista.me/files/No-Intro/Mattel%20-%20Intellivision) | [libretro](http://thumbnails.libretro.com/Mattel%20-%20Intellivision) 
 | Colecovision | [No-Intro](https://myrient.erista.me/files/No-Intro/Coleco%20-%20ColecoVision) | [libretro](http://thumbnails.libretro.com/Coleco%20-%20ColecoVision) 
+
+| Sony | Type | Thumbs |
+| -------- | ---- | ------ |
 | PlayStation  | [Redump](https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation) | [libretro](http://thumbnails.libretro.com/Sony%20-%20PlayStation)
 | PSP | [Redump](https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%20Portable) | [libretro](http://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable)
 | PlayStation 2 | [Redump](https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202) | [libretro](http://thumbnails.libretro.com/Sony%20-%20PlayStation%202)
+
+| Nintendo | Type | Thumbs |
+| -------- | ---- | ------ |
 | Game Boy | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy)
 | Game Boy Color | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy%20Color) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color)
 | Game Boy Advance | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy%20Advance) | [libretro](https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance)
@@ -31,9 +37,15 @@
 | GameCube | [Redump](https://myrient.erista.me/files/Redump/Nintendo%20-%20GameCube%20-%20NKit%20RVZ%20[zstd-19-128k]) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20GameCube)
 | Wii | [Redump](https://myrient.erista.me/files/Redump/Nintendo%20-%20Wii%20-%20NKit%20RVZ%20[zstd-19-128k]) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Wii)
 | Nintendo DS | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Nintendo%20DS%20(Decrypted)) | [libretro](https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS)
+
+| NEC | Type | Thumbs |
+| -------- | ---- | ------ |
 | PC Engine | [No-Intro](https://myrient.erista.me/files/No-Intro/NEC%20-%20PC%20Engine%20-%20TurboGrafx-16) | [libretro](http://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016)
 | PC Engine CD | [Redump](https://myrient.erista.me/files/Redump/NEC%20-%20PC%20Engine%20CD%20&%20TurboGrafx%20CD) | [libretro](http://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD)
 | PC Engine 2 | [No-Intro](https://myrient.erista.me/files/No-Intro/NEC%20-%20PC%20Engine%20SuperGrafx) | [libretro](https://thumbnails.libretro.com/NEC%20-%20PC%20Engine%20SuperGrafx)
+
+| Sega | Type | Thumbs |
+| -------- | ---- | ------ |
 | SG-1000 | [No-Intro](https://myrient.erista.me/files/No-Intro/Sega%20-%20SG-1000) | [libretro](http://thumbnails.libretro.com/Sega%20-%20SG-1000)
 | Master System | [No-Intro](https://myrient.erista.me/files/No-Intro/Sega%20-%20Master%20System%20-%20Mark%20III) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Master%20System%20-%20Mark%20III)
 | Game Gear | [No-Intro](https://myrient.erista.me/files/No-Intro/Sega%20-%20Game%20Gear) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Game%20Gear)
@@ -42,6 +54,9 @@
 | Sega CD  | [Redump](https://myrient.erista.me/files/Redump/Sega%20-%20Mega%20CD%20&%20Sega%20CD) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Mega-CD%20-%20Sega%20CD)
 | Saturn | [Redump](https://myrient.erista.me/files/Redump/Sega%20-%20Saturn) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Saturn)
 | Dreamcast |  [Redump](https://myrient.erista.me/files/Redump/Sega%20-%20Dreamcast) | [libretro](http://thumbnails.libretro.com/Sega%20-%20Dreamcast)
+
+| Other | Type | Thumbs |
+| -------- | ---- | ------ |
 | 3DO | [Redump](https://myrient.erista.me/files/Redump/Panasonic%20-%203DO%20Interactive%20Multiplayer) | [libretro](http://thumbnails.libretro.com/The%203DO%20Company%20-%203D)
 | DOS | [eXoDOS](https://the-eye.eu/public/Games/eXo/eXoDOS_v5/eXo/eXoDOS) | [libretro](http://thumbnails.libretro.com/DOS)
 | Neo Geo Pocket | [No-Intro](https://myrient.erista.me/files/No-Intro/SNK%20-%20NeoGeo%20Pocket) | [libretro](https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo%20Pocket)
