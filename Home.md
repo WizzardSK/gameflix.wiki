@@ -26,6 +26,7 @@
 
 | Nintendo | Type | Thumbs |
 | -------- | ---- | ------ |
+| Famicom Disk System | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Family%20Computer%20Disk%20System%20(FDS)) | [libretro](https://thumbnails.libretro.com/Nintendo%20-%20Family%20Computer%20Disk%20System)
 | Game Boy | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy)
 | Game Boy Color | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy%20Color) | [libretro](http://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color)
 | Game Boy Advance | [No-Intro](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Game%20Boy%20Advance) | [libretro](https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance)
